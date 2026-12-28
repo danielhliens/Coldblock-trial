@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Coldblock Trial</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><meta name="theme-color" content="#05060d">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Silkscreen;src:url(Silkscreen-Regular.ttf)}
+:root{color-scheme:dark;--you:#e0365f;--youL:#ff7d9a;--rival:#19d3c0;--ink:#fff;--soft:#d9d4c8;--panel:#24221f;--card:#f2ead6}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#1b1a18;color:var(--ink);font:11px/1.35 Silkscreen,monospace;overflow:hidden;overscroll-behavior:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer;text-align:inherit;touch-action:manipulation}
+button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+#game{position:fixed;inset:0;display:flex}
+#side{width:clamp(200px,25vw,330px);flex:none;background:var(--panel);padding:8px 12px 10px;display:flex;flex-direction:column;gap:7px}
+#top{display:flex;align-items:center;gap:8px}#top span{flex:1;white-space:nowrap}
+#top{font-size:10.5px}
+.sc{display:flex;justify-content:space-between;align-items:center;font-size:13px;line-height:1}
+.sc b{font-weight:400;font-size:27px;line-height:.95}
+.you{color:var(--youL)}.riv{color:var(--rival)}
+#bar{display:flex;gap:2px;margin:3px 0}#bar i{flex:1;height:10px;background:#57534c}#bar i.y{background:var(--you)}#bar i.r{background:var(--rival)}
+#note{color:#fff;font-size:10.5px;display:flex;justify-content:space-between;white-space:nowrap}
+#info{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:4px;scrollbar-width:thin}
+#info h2{margin:0;font-size:13px;font-weight:400;line-height:1.15}#info p{margin:0;color:var(--soft)}
+.go{background:#fff;color:#1b1a18;min-height:38px;padding:4px 10px;text-align:center;flex:none}
+.go.you{background:var(--you);color:#fff}
+.pick{display:flex;gap:8px;align-items:center;background:var(--card);color:#24221f;padding:3px 8px 3px 4px;min-height:44px;flex:none;font-size:10px;line-height:1.2}
+.pick canvas{width:34px;height:34px;flex:none}.picks{display:grid;grid-template-columns:1fr 1fr;gap:5px;flex:none;margin:2px}.pick.on{box-shadow:0 0 0 2px var(--panel),0 0 0 4px #fff}.pick{overflow-wrap:anywhere;gap:4px!important;padding-right:3px!important}
+.chips{display:flex;flex-wrap:wrap;gap:4px}.chips button{background:#3a3732;min-height:44px;padding:2px 6px 2px 2px;display:flex;align-items:center;gap:3px;font-size:10px}
+.chips canvas{width:28px;height:28px}.chips .on{box-shadow:inset 0 0 0 2px #fff}.chips .out{opacity:.55}
+#hand{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;flex:none}
+#hand button{background:var(--card);color:#24221f;min-height:56px;padding:3px 2px;text-align:center;font-size:9.5px;line-height:1.05;display:flex;flex-direction:column;align-items:center;justify-content:space-between;touch-action:none}
+#hand canvas{width:30px;height:30px}#hand .on{box-shadow:0 0 0 3px var(--panel),0 0 0 5px #fff}#hand.no button{opacity:.5}
+#btns{display:flex;gap:6px;flex:none}#btns button{flex:1}#undo{background:#3a3732;color:#fff}#btns [hidden]{display:none}#btns button:disabled{opacity:.4;cursor:default}
+#end.wait{background:#3a3732;color:#fff}
+#wrap{flex:1;position:relative;min-width:0}
+#c{position:absolute;inset:0;width:100%;height:100%;cursor:pointer;touch-action:none}
+#full,#menu{position:absolute;top:6px;right:6px;width:44px;height:44px;display:grid;place-items:center;background:#24221fd9;font-size:18px}#full{right:54px}#full[hidden]{display:none}
+#rules{position:fixed;inset:0;background:#1b1a18;z-index:3;overflow:auto;padding:14px max(16px,8vw) 24px;font-size:12px;line-height:1.5}
+#rules[hidden]{display:none}#rules h1{font-size:30px;font-weight:400;margin:6px 0 0;line-height:1}#rules a{color:#fff}.dist{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px}.dist button{background:#3a3732;min-height:46px;padding:6px 10px;line-height:1.2}.dist small{display:block;color:var(--soft);font-size:10px}#rules h2{font-size:16px;font-weight:400;margin:14px 0 4px}#rules p{margin:0 0 6px;color:var(--soft);max-width:78ch}
+#rules table{border-collapse:collapse;width:100%}#rules td,#rules th{font-weight:400;text-align:left;padding:3px 8px 3px 0;vertical-align:middle}#rules th{color:var(--soft)}#rules td canvas{width:28px;height:28px;display:block}
+#rules .row{display:flex;gap:8px;flex-wrap:wrap;position:sticky;top:-14px;background:#1b1a18;padding:8px 0;z-index:1}#rules .row .alt{background:#3a3732;color:#fff}
+#turn{display:none}
+@media(orientation:portrait) and (max-width:700px){#turn{display:grid;place-items:center;position:fixed;inset:0;background:#1b1a18;font-size:18px;z-index:4}}
+@media(max-height:385px){#side{gap:4px;padding-block:6px}.sc b{font-size:22px}#hand button{min-height:48px}#hand canvas{width:24px;height:24px}.go{min-height:34px}#info{gap:2px;font-size:10px}.pick{min-height:40px}.pick canvas{width:28px;height:28px}}
+@media(min-height:560px) and (min-width:1100px){body{font-size:13px}#side{padding:16px;gap:12px}.sc{font-size:17px}.sc b{font-size:40px}#info h2{font-size:16px}.pick{font-size:12px;min-height:58px}#hand button{min-height:78px;font-size:11px}#hand canvas{width:42px;height:42px}#note{font-size:12px}.chips button{font-size:12px}}
+</style></head><body>
+<div id="game">
+<div id="side">
+ <div id="top"><span id="when"></span><span id="left" style="text-align:right"></span></div>
+ <div><div class="sc you"><span>The Family</span><b id="ny"></b></div><div class="sc riv"><span>Santos-16</span><b id="nr"></b></div><div id="bar"></div><div id="note"></div></div>
+ <div id="info" aria-live="polite"></div>
+ <div id="hand"></div>
+ <div id="btns"><button class="go you" id="do" hidden></button><button class="go" id="undo">Undo</button><button class="go" id="end">End turn</button></div>
+</div>
+<div id="wrap"><canvas id="c" role="img" aria-label="River Heights board"></canvas><button id="menu" aria-label="Rules and settings">?</button><button id="full" aria-label="Full screen"><svg width="20" height="20" viewBox="0 0 10 10" fill="#fff" shape-rendering="crispEdges"><path d="M0 0h4v1H1v3H0zM6 0h4v4H9V1H6zM0 6h1v3h3v1H0zM9 6h1v4H6V9h3z"/></svg></button></div>
+</div>
+<div id="rules" hidden></div>
+<div id="turn">Turn your phone sideways</div>
+<script src="game.js"></script>
+<script>if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
+</body></html>
