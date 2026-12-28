@@ -1,0 +1,1147 @@
+{
+ "image": "sheet_cards_48.png",
+ "size": 48,
+ "cards": {
+  "cook-site": {
+   "name": "Cook Site",
+   "gang": "cartel",
+   "type": "op",
+   "x": 0,
+   "y": 0
+  },
+  "warehouse-lab": {
+   "name": "Warehouse Lab",
+   "gang": "cartel",
+   "type": "op",
+   "x": 48,
+   "y": 0
+  },
+  "drop-house": {
+   "name": "Drop House",
+   "gang": "cartel",
+   "type": "op",
+   "x": 96,
+   "y": 0
+  },
+  "mule-run": {
+   "name": "Mule Run",
+   "gang": "cartel",
+   "type": "op",
+   "x": 144,
+   "y": 0
+  },
+  "plaza": {
+   "name": "Plaza",
+   "gang": "cartel",
+   "type": "op",
+   "x": 192,
+   "y": 0
+  },
+  "street-team": {
+   "name": "Street Team",
+   "gang": "cartel",
+   "type": "op",
+   "x": 240,
+   "y": 0
+  },
+  "lookouts": {
+   "name": "Lookouts",
+   "gang": "cartel",
+   "type": "op",
+   "x": 288,
+   "y": 0
+  },
+  "enforcer": {
+   "name": "Enforcer",
+   "gang": "cartel",
+   "type": "op",
+   "x": 336,
+   "y": 0
+  },
+  "express": {
+   "name": "Express",
+   "gang": "cartel",
+   "type": "enh",
+   "x": 0,
+   "y": 48
+  },
+  "bulk": {
+   "name": "Bulk",
+   "gang": "cartel",
+   "type": "enh",
+   "x": 48,
+   "y": 48
+  },
+  "burner-phones": {
+   "name": "Burner Phones",
+   "gang": "cartel",
+   "type": "enh",
+   "x": 96,
+   "y": 48
+  },
+  "armed": {
+   "name": "Armed",
+   "gang": "cartel",
+   "type": "enh",
+   "x": 144,
+   "y": 48
+  },
+  "takeover": {
+   "name": "Takeover",
+   "gang": "cartel",
+   "type": "move",
+   "x": 192,
+   "y": 48
+  },
+  "ambush": {
+   "name": "Ambush",
+   "gang": "cartel",
+   "type": "move",
+   "x": 240,
+   "y": 48
+  },
+  "street-price-war": {
+   "name": "Street Price War",
+   "gang": "cartel",
+   "type": "move",
+   "x": 288,
+   "y": 48
+  },
+  "lie-low": {
+   "name": "Lie Low",
+   "gang": "cartel",
+   "type": "move",
+   "x": 336,
+   "y": 48
+  },
+  "expand": {
+   "name": "Expand",
+   "gang": "cartel",
+   "type": "upg",
+   "x": 0,
+   "y": 96
+  },
+  "chemist": {
+   "name": "Chemist",
+   "gang": "cartel",
+   "type": "conn",
+   "x": 48,
+   "y": 96
+  },
+  "wholesaler": {
+   "name": "Wholesaler",
+   "gang": "cartel",
+   "type": "conn",
+   "x": 96,
+   "y": 96
+  },
+  "fence": {
+   "name": "Fence",
+   "gang": "cartel",
+   "type": "conn",
+   "x": 144,
+   "y": 96
+  },
+  "courier-network": {
+   "name": "Courier Network",
+   "gang": "cartel",
+   "type": "conn",
+   "x": 192,
+   "y": 96
+  },
+  "plaza-boss": {
+   "name": "Plaza Boss",
+   "gang": "cartel",
+   "type": "conn",
+   "x": 240,
+   "y": 96
+  },
+  "import-line": {
+   "name": "Import Line",
+   "gang": "cartel",
+   "type": "conn",
+   "x": 288,
+   "y": 96
+  },
+  "back-kitchen": {
+   "name": "Back Kitchen",
+   "gang": "family",
+   "type": "op",
+   "x": 0,
+   "y": 144
+  },
+  "back-room": {
+   "name": "Back Room",
+   "gang": "family",
+   "type": "op",
+   "x": 48,
+   "y": 144
+  },
+  "cousins-place": {
+   "name": "Cousin\u2019s Place",
+   "gang": "family",
+   "type": "op",
+   "x": 96,
+   "y": 144
+  },
+  "social-club": {
+   "name": "Social Club",
+   "gang": "family",
+   "type": "op",
+   "x": 144,
+   "y": 144
+  },
+  "storefront": {
+   "name": "Storefront",
+   "gang": "family",
+   "type": "op",
+   "x": 192,
+   "y": 144
+  },
+  "street-corner": {
+   "name": "Street Corner",
+   "gang": "family",
+   "type": "op",
+   "x": 240,
+   "y": 144
+  },
+  "associates": {
+   "name": "Associates",
+   "gang": "family",
+   "type": "op",
+   "x": 288,
+   "y": 144
+  },
+  "soldier": {
+   "name": "Soldier",
+   "gang": "family",
+   "type": "op",
+   "x": 336,
+   "y": 144
+  },
+  "low-profile": {
+   "name": "Low Profile",
+   "gang": "family",
+   "type": "enh",
+   "x": 0,
+   "y": 192
+  },
+  "reinforced": {
+   "name": "Reinforced",
+   "gang": "family",
+   "type": "enh",
+   "x": 48,
+   "y": 192
+  },
+  "prime-spot": {
+   "name": "Prime Spot",
+   "gang": "family",
+   "type": "enh",
+   "x": 96,
+   "y": 192
+  },
+  "pure": {
+   "name": "Pure",
+   "gang": "family",
+   "type": "enh",
+   "x": 144,
+   "y": 192
+  },
+  "muscle-in": {
+   "name": "Muscle In",
+   "gang": "family",
+   "type": "move",
+   "x": 192,
+   "y": 192
+  },
+  "make-an-example": {
+   "name": "Make an Example",
+   "gang": "family",
+   "type": "move",
+   "x": 240,
+   "y": 192
+  },
+  "bribe": {
+   "name": "Bribe",
+   "gang": "family",
+   "type": "move",
+   "x": 288,
+   "y": 192
+  },
+  "protection-racket": {
+   "name": "Protection Racket",
+   "gang": "family",
+   "type": "move",
+   "x": 336,
+   "y": 192
+  },
+  "promotion": {
+   "name": "Promotion",
+   "gang": "family",
+   "type": "upg",
+   "x": 0,
+   "y": 240
+  },
+  "overhaul": {
+   "name": "Overhaul",
+   "gang": "family",
+   "type": "upg",
+   "x": 48,
+   "y": 240
+  },
+  "consigliere": {
+   "name": "Consigliere",
+   "gang": "family",
+   "type": "conn",
+   "x": 96,
+   "y": 240
+  },
+  "laundromat": {
+   "name": "Laundromat",
+   "gang": "family",
+   "type": "conn",
+   "x": 144,
+   "y": 240
+  },
+  "omerta": {
+   "name": "Omerta",
+   "gang": "family",
+   "type": "conn",
+   "x": 192,
+   "y": 240
+  },
+  "promoter": {
+   "name": "Promoter",
+   "gang": "family",
+   "type": "conn",
+   "x": 240,
+   "y": 240
+  },
+  "old-friends": {
+   "name": "Old Friends",
+   "gang": "family",
+   "type": "conn",
+   "x": 288,
+   "y": 240
+  },
+  "made-men": {
+   "name": "Made Men",
+   "gang": "family",
+   "type": "conn",
+   "x": 336,
+   "y": 240
+  },
+  "trap-kitchen": {
+   "name": "Trap Kitchen",
+   "gang": "set",
+   "type": "op",
+   "x": 0,
+   "y": 288
+  },
+  "pressure-cooker": {
+   "name": "Pressure Cooker",
+   "gang": "set",
+   "type": "op",
+   "x": 48,
+   "y": 288
+  },
+  "trap-house": {
+   "name": "Trap House",
+   "gang": "set",
+   "type": "op",
+   "x": 96,
+   "y": 288
+  },
+  "re-up-spot": {
+   "name": "Re-Up Spot",
+   "gang": "set",
+   "type": "op",
+   "x": 144,
+   "y": 288
+  },
+  "corner-crew": {
+   "name": "Corner Crew",
+   "gang": "set",
+   "type": "op",
+   "x": 192,
+   "y": 288
+  },
+  "hand-to-hand": {
+   "name": "Hand-to-Hand",
+   "gang": "set",
+   "type": "op",
+   "x": 240,
+   "y": 288
+  },
+  "day-ones": {
+   "name": "Day Ones",
+   "gang": "set",
+   "type": "op",
+   "x": 288,
+   "y": 288
+  },
+  "shooters": {
+   "name": "Shooters",
+   "gang": "set",
+   "type": "op",
+   "x": 336,
+   "y": 288
+  },
+  "strapped": {
+   "name": "Strapped",
+   "gang": "set",
+   "type": "enh",
+   "x": 0,
+   "y": 336
+  },
+  "eyes-out": {
+   "name": "Eyes Out",
+   "gang": "set",
+   "type": "enh",
+   "x": 48,
+   "y": 336
+  },
+  "fast-feet": {
+   "name": "Fast Feet",
+   "gang": "set",
+   "type": "enh",
+   "x": 96,
+   "y": 336
+  },
+  "hype": {
+   "name": "Hype",
+   "gang": "set",
+   "type": "enh",
+   "x": 144,
+   "y": 336
+  },
+  "run-up": {
+   "name": "Run Up",
+   "gang": "set",
+   "type": "move",
+   "x": 192,
+   "y": 336
+  },
+  "hit": {
+   "name": "Hit",
+   "gang": "set",
+   "type": "move",
+   "x": 240,
+   "y": 336
+  },
+  "hold-the-block": {
+   "name": "Hold the Block",
+   "gang": "set",
+   "type": "move",
+   "x": 288,
+   "y": 336
+  },
+  "cool-off": {
+   "name": "Cool Off",
+   "gang": "set",
+   "type": "move",
+   "x": 336,
+   "y": 336
+  },
+  "come-up": {
+   "name": "Come Up",
+   "gang": "set",
+   "type": "upg",
+   "x": 0,
+   "y": 384
+  },
+  "run-the-block": {
+   "name": "Run the Block",
+   "gang": "set",
+   "type": "conn",
+   "x": 48,
+   "y": 384
+  },
+  "corner-store": {
+   "name": "Corner Store",
+   "gang": "set",
+   "type": "conn",
+   "x": 96,
+   "y": 384
+  },
+  "plug": {
+   "name": "Plug",
+   "gang": "set",
+   "type": "conn",
+   "x": 144,
+   "y": 384
+  },
+  "rep": {
+   "name": "Rep",
+   "gang": "set",
+   "type": "conn",
+   "x": 192,
+   "y": 384
+  },
+  "fresh-faces": {
+   "name": "Fresh Faces",
+   "gang": "set",
+   "type": "conn",
+   "x": 240,
+   "y": 384
+  },
+  "bail-money": {
+   "name": "Bail Money",
+   "gang": "set",
+   "type": "conn",
+   "x": 288,
+   "y": 384
+  },
+  "workshop": {
+   "name": "Workshop",
+   "gang": "bikers",
+   "type": "op",
+   "x": 0,
+   "y": 432
+  },
+  "paint-shop": {
+   "name": "Paint Shop",
+   "gang": "bikers",
+   "type": "op",
+   "x": 48,
+   "y": 432
+  },
+  "clubhouse": {
+   "name": "Clubhouse",
+   "gang": "bikers",
+   "type": "op",
+   "x": 96,
+   "y": 432
+  },
+  "garage": {
+   "name": "Garage",
+   "gang": "bikers",
+   "type": "op",
+   "x": 144,
+   "y": 432
+  },
+  "roadhouse": {
+   "name": "Roadhouse",
+   "gang": "bikers",
+   "type": "op",
+   "x": 192,
+   "y": 432
+  },
+  "truck-stop": {
+   "name": "Truck Stop",
+   "gang": "bikers",
+   "type": "op",
+   "x": 240,
+   "y": 432
+  },
+  "riders": {
+   "name": "Riders",
+   "gang": "bikers",
+   "type": "op",
+   "x": 288,
+   "y": 432
+  },
+  "road-captain": {
+   "name": "Road Captain",
+   "gang": "bikers",
+   "type": "op",
+   "x": 336,
+   "y": 432
+  },
+  "saddlebags": {
+   "name": "Saddlebags",
+   "gang": "bikers",
+   "type": "enh",
+   "x": 0,
+   "y": 480
+  },
+  "loud-pipes": {
+   "name": "Loud Pipes",
+   "gang": "bikers",
+   "type": "enh",
+   "x": 48,
+   "y": 480
+  },
+  "patched-in": {
+   "name": "Patched In",
+   "gang": "bikers",
+   "type": "enh",
+   "x": 96,
+   "y": 480
+  },
+  "tune-up": {
+   "name": "Tune-Up",
+   "gang": "bikers",
+   "type": "enh",
+   "x": 144,
+   "y": 480
+  },
+  "ride-out": {
+   "name": "Ride Out",
+   "gang": "bikers",
+   "type": "move",
+   "x": 192,
+   "y": 480
+  },
+  "show-of-numbers": {
+   "name": "Show of Numbers",
+   "gang": "bikers",
+   "type": "move",
+   "x": 240,
+   "y": 480
+  },
+  "poker-run": {
+   "name": "Poker Run",
+   "gang": "bikers",
+   "type": "move",
+   "x": 288,
+   "y": 480
+  },
+  "lake-weekend": {
+   "name": "Lake Weekend",
+   "gang": "bikers",
+   "type": "move",
+   "x": 336,
+   "y": 480
+  },
+  "rebuild": {
+   "name": "Rebuild",
+   "gang": "bikers",
+   "type": "upg",
+   "x": 0,
+   "y": 528
+  },
+  "open-road": {
+   "name": "Open Road",
+   "gang": "bikers",
+   "type": "conn",
+   "x": 48,
+   "y": 528
+  },
+  "convoy": {
+   "name": "Convoy",
+   "gang": "bikers",
+   "type": "conn",
+   "x": 96,
+   "y": 528
+  },
+  "supply-run": {
+   "name": "Supply Run",
+   "gang": "bikers",
+   "type": "conn",
+   "x": 144,
+   "y": 528
+  },
+  "bar-tab": {
+   "name": "Bar Tab",
+   "gang": "bikers",
+   "type": "conn",
+   "x": 192,
+   "y": 528
+  },
+  "mother-chapter": {
+   "name": "Mother Chapter",
+   "gang": "bikers",
+   "type": "conn",
+   "x": 240,
+   "y": 528
+  },
+  "brotherhood": {
+   "name": "Brotherhood",
+   "gang": "bikers",
+   "type": "conn",
+   "x": 288,
+   "y": 528
+  },
+  "machine-shed": {
+   "name": "Machine Shed",
+   "gang": "prairies",
+   "type": "op",
+   "x": 0,
+   "y": 576
+  },
+  "grain-elevator": {
+   "name": "Grain Elevator",
+   "gang": "prairies",
+   "type": "op",
+   "x": 48,
+   "y": 576
+  },
+  "root-cellar": {
+   "name": "Root Cellar",
+   "gang": "prairies",
+   "type": "op",
+   "x": 96,
+   "y": 576
+  },
+  "quonset": {
+   "name": "Quonset",
+   "gang": "prairies",
+   "type": "op",
+   "x": 144,
+   "y": 576
+  },
+  "farm-stand": {
+   "name": "Farm Stand",
+   "gang": "prairies",
+   "type": "op",
+   "x": 192,
+   "y": 576
+  },
+  "general-store": {
+   "name": "General Store",
+   "gang": "prairies",
+   "type": "op",
+   "x": 240,
+   "y": 576
+  },
+  "farmhands": {
+   "name": "Farmhands",
+   "gang": "prairies",
+   "type": "op",
+   "x": 288,
+   "y": 576
+  },
+  "good-neighbours": {
+   "name": "Good Neighbours",
+   "gang": "prairies",
+   "type": "op",
+   "x": 336,
+   "y": 576
+  },
+  "good-soil": {
+   "name": "Good Soil",
+   "gang": "prairies",
+   "type": "enh",
+   "x": 0,
+   "y": 624
+  },
+  "windbreak": {
+   "name": "Windbreak",
+   "gang": "prairies",
+   "type": "enh",
+   "x": 48,
+   "y": 624
+  },
+  "back-roads": {
+   "name": "Back Roads",
+   "gang": "prairies",
+   "type": "enh",
+   "x": 96,
+   "y": 624
+  },
+  "quiet-life": {
+   "name": "Quiet Life",
+   "gang": "prairies",
+   "type": "enh",
+   "x": 144,
+   "y": 624
+  },
+  "stake-a-claim": {
+   "name": "Stake a Claim",
+   "gang": "prairies",
+   "type": "move",
+   "x": 192,
+   "y": 624
+  },
+  "fence-dispute": {
+   "name": "Fence Dispute",
+   "gang": "prairies",
+   "type": "move",
+   "x": 240,
+   "y": 624
+  },
+  "harvest": {
+   "name": "Harvest",
+   "gang": "prairies",
+   "type": "move",
+   "x": 288,
+   "y": 624
+  },
+  "town-hall": {
+   "name": "Town Hall",
+   "gang": "prairies",
+   "type": "move",
+   "x": 336,
+   "y": 624
+  },
+  "good-season": {
+   "name": "Good Season",
+   "gang": "prairies",
+   "type": "upg",
+   "x": 0,
+   "y": 672
+  },
+  "heritage-farm": {
+   "name": "Heritage Farm",
+   "gang": "prairies",
+   "type": "upg",
+   "x": 48,
+   "y": 672
+  },
+  "co-op": {
+   "name": "Co-op",
+   "gang": "prairies",
+   "type": "conn",
+   "x": 96,
+   "y": 672
+  },
+  "almanac": {
+   "name": "Almanac",
+   "gang": "prairies",
+   "type": "conn",
+   "x": 144,
+   "y": 672
+  },
+  "handshake-deal": {
+   "name": "Handshake Deal",
+   "gang": "prairies",
+   "type": "conn",
+   "x": 192,
+   "y": 672
+  },
+  "country-mile": {
+   "name": "Country Mile",
+   "gang": "prairies",
+   "type": "conn",
+   "x": 240,
+   "y": 672
+  },
+  "barn-raising": {
+   "name": "Barn Raising",
+   "gang": "prairies",
+   "type": "conn",
+   "x": 288,
+   "y": 672
+  },
+  "market-day": {
+   "name": "Market Day",
+   "gang": "prairies",
+   "type": "conn",
+   "x": 336,
+   "y": 672
+  },
+  "shell-company": {
+   "name": "Shell Company",
+   "gang": "syndicate",
+   "type": "op",
+   "x": 0,
+   "y": 720
+  },
+  "holding-company": {
+   "name": "Holding Company",
+   "gang": "syndicate",
+   "type": "op",
+   "x": 48,
+   "y": 720
+  },
+  "guest-house": {
+   "name": "Guest House",
+   "gang": "syndicate",
+   "type": "op",
+   "x": 96,
+   "y": 720
+  },
+  "penthouse": {
+   "name": "Penthouse",
+   "gang": "syndicate",
+   "type": "op",
+   "x": 144,
+   "y": 720
+  },
+  "wine-bar": {
+   "name": "Wine Bar",
+   "gang": "syndicate",
+   "type": "op",
+   "x": 192,
+   "y": 720
+  },
+  "concierge": {
+   "name": "Concierge",
+   "gang": "syndicate",
+   "type": "op",
+   "x": 240,
+   "y": 720
+  },
+  "private-security": {
+   "name": "Private Security",
+   "gang": "syndicate",
+   "type": "op",
+   "x": 288,
+   "y": 720
+  },
+  "fixers": {
+   "name": "Fixers",
+   "gang": "syndicate",
+   "type": "op",
+   "x": 336,
+   "y": 720
+  },
+  "paperwork": {
+   "name": "Paperwork",
+   "gang": "syndicate",
+   "type": "enh",
+   "x": 0,
+   "y": 768
+  },
+  "good-address": {
+   "name": "Good Address",
+   "gang": "syndicate",
+   "type": "enh",
+   "x": 48,
+   "y": 768
+  },
+  "tax-break": {
+   "name": "Tax Break",
+   "gang": "syndicate",
+   "type": "enh",
+   "x": 96,
+   "y": 768
+  },
+  "alarm-system": {
+   "name": "Alarm System",
+   "gang": "syndicate",
+   "type": "enh",
+   "x": 144,
+   "y": 768
+  },
+  "hostile-takeover": {
+   "name": "Hostile Takeover",
+   "gang": "syndicate",
+   "type": "move",
+   "x": 192,
+   "y": 768
+  },
+  "buyout": {
+   "name": "Buyout",
+   "gang": "syndicate",
+   "type": "move",
+   "x": 240,
+   "y": 768
+  },
+  "lawyer-up": {
+   "name": "Lawyer Up",
+   "gang": "syndicate",
+   "type": "move",
+   "x": 288,
+   "y": 768
+  },
+  "billable-hours": {
+   "name": "Billable Hours",
+   "gang": "syndicate",
+   "type": "move",
+   "x": 336,
+   "y": 768
+  },
+  "restructure": {
+   "name": "Restructure",
+   "gang": "syndicate",
+   "type": "upg",
+   "x": 0,
+   "y": 816
+  },
+  "offshore-account": {
+   "name": "Offshore Account",
+   "gang": "syndicate",
+   "type": "conn",
+   "x": 48,
+   "y": 816
+  },
+  "retainer": {
+   "name": "Retainer",
+   "gang": "syndicate",
+   "type": "conn",
+   "x": 96,
+   "y": 816
+  },
+  "defence-attorney": {
+   "name": "Defence Attorney",
+   "gang": "syndicate",
+   "type": "conn",
+   "x": 144,
+   "y": 816
+  },
+  "dirty-cops": {
+   "name": "Dirty Cops",
+   "gang": "syndicate",
+   "type": "conn",
+   "x": 192,
+   "y": 816
+  },
+  "silent-partner": {
+   "name": "Silent Partner",
+   "gang": "syndicate",
+   "type": "conn",
+   "x": 240,
+   "y": 816
+  },
+  "portfolio": {
+   "name": "Portfolio",
+   "gang": "syndicate",
+   "type": "conn",
+   "x": 288,
+   "y": 816
+  },
+  "bando": {
+   "name": "Bando",
+   "gang": "roadmen",
+   "type": "op",
+   "x": 0,
+   "y": 864
+  },
+  "lock-up": {
+   "name": "Lock-Up",
+   "gang": "roadmen",
+   "type": "op",
+   "x": 48,
+   "y": 864
+  },
+  "tower-block": {
+   "name": "Tower Block",
+   "gang": "roadmen",
+   "type": "op",
+   "x": 96,
+   "y": 864
+  },
+  "top-floor": {
+   "name": "Top Floor",
+   "gang": "roadmen",
+   "type": "op",
+   "x": 144,
+   "y": 864
+  },
+  "trap-line": {
+   "name": "Trap Line",
+   "gang": "roadmen",
+   "type": "op",
+   "x": 192,
+   "y": 864
+  },
+  "ped-drop": {
+   "name": "Ped Drop",
+   "gang": "roadmen",
+   "type": "op",
+   "x": 240,
+   "y": 864
+  },
+  "youngers": {
+   "name": "Youngers",
+   "gang": "roadmen",
+   "type": "op",
+   "x": 288,
+   "y": 864
+  },
+  "olders": {
+   "name": "Olders",
+   "gang": "roadmen",
+   "type": "op",
+   "x": 336,
+   "y": 864
+  },
+  "balaclavas": {
+   "name": "Balaclavas",
+   "gang": "roadmen",
+   "type": "enh",
+   "x": 0,
+   "y": 912
+  },
+  "e-bikes": {
+   "name": "E-Bikes",
+   "gang": "roadmen",
+   "type": "enh",
+   "x": 48,
+   "y": 912
+  },
+  "second-phone": {
+   "name": "Second Phone",
+   "gang": "roadmen",
+   "type": "enh",
+   "x": 96,
+   "y": 912
+  },
+  "postcode-pride": {
+   "name": "Postcode Pride",
+   "gang": "roadmen",
+   "type": "enh",
+   "x": 144,
+   "y": 912
+  },
+  "roll-deep": {
+   "name": "Roll Deep",
+   "gang": "roadmen",
+   "type": "move",
+   "x": 192,
+   "y": 912
+  },
+  "ride-through": {
+   "name": "Ride Through",
+   "gang": "roadmen",
+   "type": "move",
+   "x": 240,
+   "y": 912
+  },
+  "quick-flip": {
+   "name": "Quick Flip",
+   "gang": "roadmen",
+   "type": "move",
+   "x": 288,
+   "y": 912
+  },
+  "go-ghost": {
+   "name": "Go Ghost",
+   "gang": "roadmen",
+   "type": "move",
+   "x": 336,
+   "y": 912
+  },
+  "step-up": {
+   "name": "Step Up",
+   "gang": "roadmen",
+   "type": "upg",
+   "x": 0,
+   "y": 960
+  },
+  "country-line": {
+   "name": "Country Line",
+   "gang": "roadmen",
+   "type": "conn",
+   "x": 48,
+   "y": 960
+  },
+  "group-chat": {
+   "name": "Group Chat",
+   "gang": "roadmen",
+   "type": "conn",
+   "x": 96,
+   "y": 960
+  },
+  "whole-estate": {
+   "name": "Whole Estate",
+   "gang": "roadmen",
+   "type": "conn",
+   "x": 144,
+   "y": 960
+  },
+  "the-link": {
+   "name": "The Link",
+   "gang": "roadmen",
+   "type": "conn",
+   "x": 192,
+   "y": 960
+  },
+  "on-the-block": {
+   "name": "On the Block",
+   "gang": "roadmen",
+   "type": "conn",
+   "x": 240,
+   "y": 960
+  },
+  "no-face-no-case": {
+   "name": "No Face, No Case",
+   "gang": "roadmen",
+   "type": "conn",
+   "x": 288,
+   "y": 960
+  }
+ }
+}

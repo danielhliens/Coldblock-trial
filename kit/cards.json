@@ -1,0 +1,405 @@
+{
+ "family": {
+  "name": "The Family",
+  "colour": "#c81c34",
+  "light": "#ff8a78",
+  "cards": {
+   "soldier": {
+    "name": "Soldier",
+    "type": "unit",
+    "job": "guard",
+    "label": "Guard",
+    "stats": [
+     ["at",29],
+     ["hp",456],
+     ["sp",23],
+     ["mv",1]
+    ],
+    "text": "Stands at the front and soaks up the damage.",
+    "role": "guard",
+    "likes": "water",
+    "pic": "soldier",
+    "x": -8
+   },
+   "inner-circle": {
+    "name": "Inner Circle",
+    "type": "unit",
+    "job": "heavy",
+    "label": "Heavy",
+    "stats": [
+     ["at",34],
+     ["hp",384],
+     ["sp",18],
+     ["mv",1]
+    ],
+    "text": "Hits up to three enemies at once.",
+    "role": "heavy",
+    "likes": "open",
+    "pic": "inner-circle",
+    "x": -7
+   },
+   "associates": {
+    "name": "Associates",
+    "type": "unit",
+    "job": "swarm",
+    "label": "Swarm",
+    "stats": [
+     ["at",29],
+     ["hp",210],
+     ["sp",41],
+     ["mv",2]
+    ],
+    "text": "All three go hard at one enemy.",
+    "role": "swarm",
+    "likes": "packed",
+    "pic": "associates",
+    "x": -8
+   },
+   "consulente": {
+    "name": "Consulente",
+    "type": "unit",
+    "job": "support",
+    "label": "Support",
+    "stats": [
+     ["at",12],
+     ["hp",168],
+     ["sp",41],
+     ["mv",2]
+    ],
+    "text": "Everyone fighting beside it gets +15% attack.",
+    "role": "support",
+    "likes": "packed",
+    "pic": "consulente",
+    "x": -12
+   },
+   "promoter": {
+    "name": "Promoter",
+    "type": "unit",
+    "job": "ranged",
+    "label": "Ranged",
+    "stats": [
+     ["at",32],
+     ["hp",156],
+     ["sp",27],
+     ["mv",1],
+     ["rg",1]
+    ],
+    "text": "Hits from close range, and is hit last.",
+    "role": "ranged",
+    "likes": "open",
+    "pic": "promoter",
+    "x": -10
+   },
+   "back-kitchen": {
+    "name": "Back Kitchen",
+    "type": "bld",
+    "job": "lab",
+    "label": "Building",
+    "stats": [
+     ["at","+5%"]
+    ],
+    "text": "Each turn, fighters here and next door gain 5% attack for good.",
+    "kind": "lab",
+    "icon": "lab",
+    "pic": "card-family-lab"
+   },
+   "cousins-place": {
+    "name": "Cousin’s Place",
+    "type": "bld",
+    "job": "safehouse",
+    "label": "Building",
+    "stats": [
+     ["hp","+5%"]
+    ],
+    "text": "Each turn, fighters here and next door gain 5% HP for good.",
+    "kind": "safehouse",
+    "icon": "safe",
+    "pic": "card-family-safehouse"
+   },
+   "storefront": {
+    "name": "Storefront",
+    "type": "bld",
+    "job": "garage",
+    "label": "Building",
+    "stats": [
+     ["sp","+5%"]
+    ],
+    "text": "Each turn, fighters here and next door gain 5% speed for good.",
+    "kind": "garage",
+    "icon": "garage",
+    "pic": "card-family-garage"
+   },
+   "protection-racket": {
+    "name": "Protection Racket",
+    "type": "enh",
+    "job": "dig",
+    "label": "Enhance",
+    "stats": [
+     ["dig","+40%"]
+    ],
+    "text": "One fighter gains HP and attack each turn it stays put.",
+    "icon": "dig",
+    "pic": "protection-racket"
+   },
+   "reinforced": {
+    "name": "Reinforced",
+    "type": "enh",
+    "job": "hp",
+    "label": "Enhance",
+    "stats": [
+     ["hp","+50%"]
+    ],
+    "text": "One fighter gets this much more HP, for good.",
+    "icon": "hp",
+    "pic": "reinforced"
+   },
+   "muscle-in": {
+    "name": "Muscle In",
+    "type": "enh",
+    "job": "at",
+    "label": "Enhance",
+    "stats": [
+     ["at","+50%"]
+    ],
+    "text": "One fighter gets this much more attack, for good.",
+    "icon": "at",
+    "pic": "muscle-in"
+   },
+   "house-blend": {
+    "name": "House Blend",
+    "type": "enh",
+    "job": "sp",
+    "label": "Enhance",
+    "stats": [
+     ["sp","+60%"]
+    ],
+    "text": "One fighter gets this much more speed, for good.",
+    "icon": "sp",
+    "pic": "pure"
+   },
+   "old-friends": {
+    "name": "Old Friends",
+    "type": "enh",
+    "job": "line",
+    "label": "Supply line",
+    "stats": [
+     ["link","Join 2"]
+    ],
+    "text": "Joins two buildings, so both help fighters near either.",
+    "icon": "link",
+    "pic": "old-friends",
+    "line": 1
+   }
+  }
+ },
+ "cartel": {
+  "name": "Santos-16",
+  "colour": "#1aaaa4",
+  "light": "#84f4e2",
+  "cards": {
+   "night-runner": {
+    "name": "Night Runner",
+    "type": "unit",
+    "job": "runner",
+    "label": "Runner",
+    "stats": [
+     ["at",19],
+     ["hp",90],
+     ["sp",77],
+     ["mv",3]
+    ],
+    "text": "Slows the first enemy it meets.",
+    "role": "runner",
+    "likes": "road",
+    "pic": "night-runner",
+    "x": -14
+   },
+   "halcones": {
+    "name": "Halcones",
+    "type": "unit",
+    "job": "off-road",
+    "label": "Off-road",
+    "stats": [
+     ["at",31],
+     ["hp",139],
+     ["sp",66],
+     ["mv",2]
+    ],
+    "text": "Cuts across parks and blocks to hit the back.",
+    "role": "off-road",
+    "likes": "park",
+    "pic": "halcones",
+    "x": -8
+   },
+   "operadores": {
+    "name": "Operadores",
+    "type": "unit",
+    "job": "swarm",
+    "label": "Swarm",
+    "stats": [
+     ["at",29],
+     ["hp",144],
+     ["sp",50],
+     ["mv",2]
+    ],
+    "text": "Goes hard at one enemy.",
+    "role": "swarm",
+    "likes": "packed",
+    "pic": "operadores",
+    "x": -13
+   },
+   "sicarios": {
+    "name": "Sicarios",
+    "type": "unit",
+    "job": "heavy",
+    "label": "Heavy",
+    "stats": [
+     ["at",34],
+     ["hp",262],
+     ["sp",22],
+     ["mv",1]
+    ],
+    "text": "Hits up to three enemies at once.",
+    "role": "heavy",
+    "likes": "open",
+    "pic": "sicarios",
+    "x": -11
+   },
+   "lugartenientes": {
+    "name": "Lugartenientes",
+    "type": "unit",
+    "job": "support",
+    "label": "Support",
+    "stats": [
+     ["at",12],
+     ["hp",115],
+     ["sp",50],
+     ["mv",2]
+    ],
+    "text": "Everyone fighting beside it gets +15% attack.",
+    "role": "support",
+    "likes": "packed",
+    "pic": "lugartenientes",
+    "x": -13
+   },
+   "lookouts": {
+    "name": "Lookouts",
+    "type": "unit",
+    "job": "ranged",
+    "label": "Ranged",
+    "stats": [
+     ["at",28],
+     ["hp",107],
+     ["sp",33],
+     ["mv",1],
+     ["rg",2]
+    ],
+    "text": "Hits from far away, and is hit last.",
+    "role": "ranged",
+    "likes": "open",
+    "pic": "lookouts",
+    "x": -9
+   },
+   "warehouse-lab": {
+    "name": "Warehouse Lab",
+    "type": "bld",
+    "job": "lab",
+    "label": "Building",
+    "stats": [
+     ["at","+5%"]
+    ],
+    "text": "Each turn, fighters here and next door gain 5% attack for good.",
+    "kind": "lab",
+    "icon": "lab",
+    "pic": "card-cartel-lab"
+   },
+   "drop-house": {
+    "name": "Drop House",
+    "type": "bld",
+    "job": "safehouse",
+    "label": "Building",
+    "stats": [
+     ["hp","+5%"]
+    ],
+    "text": "Each turn, fighters here and next door gain 5% HP for good.",
+    "kind": "safehouse",
+    "icon": "safe",
+    "pic": "card-cartel-safehouse"
+   },
+   "plaza": {
+    "name": "Plaza",
+    "type": "bld",
+    "job": "garage",
+    "label": "Building",
+    "stats": [
+     ["sp","+5%"]
+    ],
+    "text": "Each turn, fighters here and next door gain 5% speed for good.",
+    "kind": "garage",
+    "icon": "garage",
+    "pic": "card-cartel-garage"
+   },
+   "express": {
+    "name": "Express",
+    "type": "enh",
+    "job": "sp",
+    "label": "Enhance",
+    "stats": [
+     ["sp","+60%"]
+    ],
+    "text": "One fighter gets this much more speed, for good.",
+    "icon": "sp",
+    "pic": "express"
+   },
+   "quick-strike": {
+    "name": "Quick Strike",
+    "type": "enh",
+    "job": "at",
+    "label": "Enhance",
+    "stats": [
+     ["at","+50%"]
+    ],
+    "text": "One fighter gets this much more attack, for good.",
+    "icon": "at",
+    "pic": "ambush"
+   },
+   "bulk": {
+    "name": "Bulk",
+    "type": "enh",
+    "job": "hp",
+    "label": "Enhance",
+    "stats": [
+     ["hp","+50%"]
+    ],
+    "text": "One fighter gets this much more HP, for good.",
+    "icon": "hp",
+    "pic": "bulk"
+   },
+   "radios": {
+    "name": "Radios",
+    "type": "enh",
+    "job": "rg",
+    "label": "Enhance",
+    "stats": [
+     ["rg","+1"]
+    ],
+    "text": "One fighter hits from further away.",
+    "icon": "rg",
+    "pic": "burner-phones"
+   },
+   "courier-network": {
+    "name": "Courier Network",
+    "type": "enh",
+    "job": "line",
+    "label": "Supply line",
+    "stats": [
+     ["link","Join 2"]
+    ],
+    "text": "Joins two buildings, so both help fighters near either.",
+    "icon": "link",
+    "pic": "courier-network",
+    "line": 1
+   }
+  }
+ }
+}
