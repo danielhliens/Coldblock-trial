@@ -96,9 +96,9 @@
     "job": "lab",
     "label": "Building",
     "stats": [
-     ["at","+5%"]
+     ["at","+2%"]
     ],
-    "text": "Each turn, fighters here and next door gain 5% attack for good.",
+    "text": "Each turn, fighters here and next door gain 2% attack for good.",
     "kind": "lab",
     "icon": "lab",
     "pic": "card-family-lab"
@@ -109,9 +109,9 @@
     "job": "safehouse",
     "label": "Building",
     "stats": [
-     ["hp","+5%"]
+     ["hp","+2%"]
     ],
-    "text": "Each turn, fighters here and next door gain 5% HP for good.",
+    "text": "Each turn, fighters here and next door gain 2% HP for good.",
     "kind": "safehouse",
     "icon": "safe",
     "pic": "card-family-safehouse"
@@ -122,9 +122,9 @@
     "job": "garage",
     "label": "Building",
     "stats": [
-     ["sp","+5%"]
+     ["sp","+2%"]
     ],
-    "text": "Each turn, fighters here and next door gain 5% speed for good.",
+    "text": "Each turn, fighters here and next door gain 2% speed for good.",
     "kind": "garage",
     "icon": "garage",
     "pic": "card-family-garage"
@@ -147,7 +147,7 @@
     "job": "hp",
     "label": "Enhance",
     "stats": [
-     ["hp","+50%"]
+     ["hp","+100%"]
     ],
     "text": "One fighter gets this much more HP, for good.",
     "icon": "hp",
@@ -159,7 +159,7 @@
     "job": "at",
     "label": "Enhance",
     "stats": [
-     ["at","+50%"]
+     ["at","+100%"]
     ],
     "text": "One fighter gets this much more attack, for good.",
     "icon": "at",
@@ -306,9 +306,9 @@
     "job": "lab",
     "label": "Building",
     "stats": [
-     ["at","+5%"]
+     ["at","+2%"]
     ],
-    "text": "Each turn, fighters here and next door gain 5% attack for good.",
+    "text": "Each turn, fighters here and next door gain 2% attack for good.",
     "kind": "lab",
     "icon": "lab",
     "pic": "card-cartel-lab"
@@ -319,9 +319,9 @@
     "job": "safehouse",
     "label": "Building",
     "stats": [
-     ["hp","+5%"]
+     ["hp","+2%"]
     ],
-    "text": "Each turn, fighters here and next door gain 5% HP for good.",
+    "text": "Each turn, fighters here and next door gain 2% HP for good.",
     "kind": "safehouse",
     "icon": "safe",
     "pic": "card-cartel-safehouse"
@@ -332,9 +332,9 @@
     "job": "garage",
     "label": "Building",
     "stats": [
-     ["sp","+5%"]
+     ["sp","+2%"]
     ],
-    "text": "Each turn, fighters here and next door gain 5% speed for good.",
+    "text": "Each turn, fighters here and next door gain 2% speed for good.",
     "kind": "garage",
     "icon": "garage",
     "pic": "card-cartel-garage"
@@ -357,7 +357,7 @@
     "job": "at",
     "label": "Enhance",
     "stats": [
-     ["at","+50%"]
+     ["at","+100%"]
     ],
     "text": "One fighter gets this much more attack, for good.",
     "icon": "at",
@@ -369,7 +369,7 @@
     "job": "hp",
     "label": "Enhance",
     "stats": [
-     ["hp","+50%"]
+     ["hp","+100%"]
     ],
     "text": "One fighter gets this much more HP, for good.",
     "icon": "hp",
